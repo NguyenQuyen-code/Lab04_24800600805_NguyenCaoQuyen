@@ -429,6 +429,8 @@
             dgvSinhVien.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvSinhVien.Size = new Size(761, 511);
             dgvSinhVien.TabIndex = 4;
+            dgvSinhVien.CellClick += dgvSinhVien_CellClick;
+           
             // 
             // colMSSV
             // 
